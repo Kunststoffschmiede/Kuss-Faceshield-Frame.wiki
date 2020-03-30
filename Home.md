@@ -1,6 +1,6 @@
 Welcome to the Kuss_Faceshield_Frame wiki!
 
-![Render Kuss_Faceshield](https://imgur.com/I3vTU8b)
+![Render Kuss_Faceshield](https://ibb.co/TRvMgwg)
 
 here we are give you a few tips on how to use the Files we provide
 and give you some background information on a few topics.
