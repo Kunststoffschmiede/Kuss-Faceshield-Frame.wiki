@@ -1,4 +1,4 @@
-For 3D Printing the frame use the provided .STL file.
+For 3D printing the frame use the provided [.STL file](https://github.com/Kunststoffschmiede/Kuss_Faceshield_Frame/blob/master/Kuss_Faceshield_Frame_Injection_3DPrint.stl)
 
 Some information before you start printing:
 * The minimum required printbed size is: 205x145 mm
