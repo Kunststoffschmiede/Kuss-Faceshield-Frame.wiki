@@ -1,4 +1,4 @@
-To laser / cut the sheet, please use the provided .DXF file!
+To laser / cut the sheet, please use the provided [.DXF file](https://github.com/Kunststoffschmiede/Kuss_Faceshield_Frame/blob/master/Kuss_Faceshield.dxf)!
 * Prefered Material for the sheet is PET
 * The sheet should be at least 0.4 mm thick (0.8 mm is better)
 
