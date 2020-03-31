@@ -9,3 +9,4 @@ Infos before you start:
 * Use Polypropylene (PP) as the prefered material.
 * Part dimensions: 204 x 143 x 18 mm
 * Part weight (PP): 29.1 g
+* Projected area of part: ~ 37 cm^2
