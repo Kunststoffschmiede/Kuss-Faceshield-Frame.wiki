@@ -1,4 +1,4 @@
-Welcome to the Kuss_Faceshield_Frame wiki!
+Welcome to the Kuss_Faceshield_Frame wiki! This design is open-source under the [Attribution-NonCommercial-ShareAlike Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Attribution-NonCommercial-ShareAlike%20Licence.pdf)
 Here we give you a few tips on how to use the Files we provide in the <> Code section
 and give you some background information on a few topics.
 
@@ -16,8 +16,6 @@ A big thank you to our partners that helped a lot realizing this project:
 * [Biosaxony](https://www.biosaxony.com/)
 * [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
 * [1st Mould](https://www.1st-mould.de/)
-
-This product runs under the [Attribution-NonCommercial-ShareAlike Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Attribution-NonCommercial-ShareAlike%20Licence.pdf)
 
 If you are searching for someone to 3D print the frame or help you CNC mill the injection mould visit:
 https://www.makervsvirus.org/de/ (Germany only)
