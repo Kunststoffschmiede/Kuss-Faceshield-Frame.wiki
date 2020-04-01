@@ -1,4 +1,6 @@
 Welcome to the Kuss_Faceshield_Frame wiki!
+Here we give you a few tips on how to use the Files we provide in th <> Code section
+and give you some background information on a few topics.
 
 ## Please use recycled material for production! 
 
@@ -8,8 +10,6 @@ If you are struggling to obtain some in your area (Germany/Austria/Switzerland +
 
 ![Render Kuss_Faceshield](https://github.com/Kunststoffschmiede/Kuss_Faceshield_Frame/blob/master/Kuss_Faceshield_Frame_Injection_3DPrint_2.jpg)
 
-here we give you a few tips on how to use the Files we provide
-and give you some background information on a few topics.
 
 A big thank you to our partners that helped a lot realizing this project:
 * [Dresden Concept](https://www.dresden-concept.de/home.html) 
