@@ -8,7 +8,7 @@ Even though time is pressing, we strongly advise against the use of virgin plast
 
 If you are struggling to obtain some in your area (Germany/Austria/Switzerland + possibly rest of Europe), we can help! Please get in touch: info@kunststoffschmiede.org
 
-![Render Kuss_Faceshield](https://github.com/Kunststoffschmiede/Kuss_Faceshield_Frame/blob/master/Kuss_Faceshield_Frame_Injection_3DPrint_2.jpg)
+![Render Kuss_Faceshield](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Kuss_Faceshield_Frame_Injection_Render_1.jpg)
 
 
 A big thank you to our partners that helped a lot realizing this project:
