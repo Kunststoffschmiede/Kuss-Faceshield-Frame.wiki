@@ -17,5 +17,7 @@ A big thank you to our partners that helped a lot realizing this project:
 * [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
 * [1st Mould](https://www.1st-mould.de/)
 
+This product runs under the [Attribution-NonCommercial-ShareAlike Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Attribution-NonCommercial-ShareAlike%20Licence.pdf)
+
 If you are searching for someone to 3D print the frame or help you CNC mill the injection mould visit:
 https://www.makervsvirus.org/de/ (Germany only)
