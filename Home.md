@@ -1,6 +1,8 @@
-Welcome to the Kuss_Faceshield_Frame wiki! This design is open-source under the [Attribution-NonCommercial-ShareAlike Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Attribution-NonCommercial-ShareAlike%20Licence.pdf)
+Welcome to the Kuss_Faceshield_Frame wiki! 
 Here we give you a few tips on how to use the Files we provide in the <> Code section
 and give you some background information on a few topics.
+
+This design is open-source under the [Attribution-NonCommercial-ShareAlike Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Attribution-NonCommercial-ShareAlike%20Licence.pdf)
 
 ## Please use recycled material for production! 
 
