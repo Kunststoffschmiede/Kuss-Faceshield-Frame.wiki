@@ -11,6 +11,11 @@ Infos before you start:
 Here you have a view of the mould / parting line:
 ![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
 
-And some Renderings:
-![Render 2](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Kuss_Faceshield_Frame_Injection_Render_2.jpg)
+Our partner used a 2 cavity mould as shown here:
+![mould 1](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6874.JPG)
+![mould 2](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6883.JPG)
 
+Cycle-time for the 2 pieces is roughly 30 sec:
+![arburg](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6890.JPG)
+![machine](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6891.JPG)
+![many](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6899.JPG)
