@@ -12,6 +12,7 @@ If you are struggling to obtain some in your area (Germany/Austria/Switzerland +
 
 ![production](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6894.JPG)
 ![on face](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6903.JPG)
+![terrazzo](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6873.JPG)
 ![Render Kuss_Faceshield](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Kuss_Faceshield_Frame_Injection_Render_1.jpg)
 
 
