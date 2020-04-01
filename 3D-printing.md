@@ -2,7 +2,7 @@ For 3D printing the frame please use the provided [.STL file](https://github.com
 
 Some information before you start printing:
 * The minimum required printbed size is: 205x145 mm
-* Prefered material: PETG
+* Preferred material: PETG
 * Nozzle width: 0.4-0.6 mm
 * Layer height: 0.2-0.5 mm
 * Printtime with 0.6 mm nozzle: ~ 1:20h
