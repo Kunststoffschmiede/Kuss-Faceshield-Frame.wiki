@@ -4,6 +4,8 @@ Infos before you start:
 * 2° draft angle for easy ejection
 * simple 2-part mould. No undercuts
 * Use Polypropylene (PP) as the preferred material.
+* The material should be free of additives like UV stabilisators because they can lead to skin irritations
+* The material should also be resistant to disinfectant
 * Part dimensions: 204 x 143 x 18 mm
 * Part weight (PP): 29.1 g
 * Projected area of part: ~ 37 cm^2
