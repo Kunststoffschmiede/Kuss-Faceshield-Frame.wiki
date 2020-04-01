@@ -11,3 +11,6 @@ Infos before you start:
 Here you have a view of the mould / parting line:
 ![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
 
+And some Renderings:
+![Render 2](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Kuss_Faceshield_Frame_Injection_Render_2.jpg)
+
