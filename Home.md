@@ -12,7 +12,8 @@ If you are struggling to obtain some in your area (Germany/Austria/Switzerland +
 
 
 A big thank you to our partners that helped a lot realizing this project:
-* [Dresden Concept](https://www.dresden-concept.de/home.html) 
+* [Dresden Concept](https://www.dresden-concept.de/services/coronavirus-3d-druck.html) 
+* [Biosaxony](https://www.biosaxony.com/)
 * [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
 * [1st Mould](https://www.1st-mould.de/)
 
