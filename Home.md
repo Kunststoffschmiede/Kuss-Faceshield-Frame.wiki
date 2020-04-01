@@ -3,6 +3,7 @@ Here we give you a few tips on how to use the Files we provide in the <> Code se
 and give you some background information on a few topics.
 
 This design is open-source under the [Attribution-NonCommercial-ShareAlike Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Attribution-NonCommercial-ShareAlike%20Licence.pdf)
+![CC Licence](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/CC%20Licence.jpg)
 
 ## Please use recycled material for production! 
 
