@@ -1,5 +1,5 @@
 Welcome to the Kuss_Faceshield_Frame wiki!
-Here we give you a few tips on how to use the Files we provide in th <> Code section
+Here we give you a few tips on how to use the Files we provide in the <> Code section
 and give you some background information on a few topics.
 
 ## Please use recycled material for production! 
