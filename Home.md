@@ -1,9 +1,20 @@
 Welcome to the Kuss_Faceshield_Frame wiki!
 
+## Please use recycled material for production! 
+
+Even though time is pressing, we strongly advise against the use of virgin plastic. Our climate and environment should not be suffering from our health! There are plenty of high quality secondary materials available. 
+
+If you are struggling to obtain some in your area (Germany/Austria/Switzerland + possibly rest of Europe), we can help! Please get in touch: info@kunststoffschmiede.org
+
 ![Render Kuss_Faceshield](https://github.com/Kunststoffschmiede/Kuss_Faceshield_Frame/blob/master/Kuss_Faceshield_Frame_Injection_3DPrint_2.jpg)
 
 here we give you a few tips on how to use the Files we provide
 and give you some background information on a few topics.
+
+A big thank you to our partners that helped a lot realizing this project:
+* [Dresden Concept](https://www.dresden-concept.de/home.html) 
+* [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
+* [1st Mould](https://www.1st-mould.de/)
 
 If you are searching for someone to 3D print the frame or help you CNC mill the injection mould visit:
 https://www.makervsvirus.org/de/ (Germany only)
