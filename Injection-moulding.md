@@ -10,7 +10,8 @@ Infos before you start:
 * Part weight (PP): 29.1 g
 * Projected area of part: ~ 37 cm^2
 
-We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). It`s a powerful CAD tool and free if you use it for non-commercail purposes.
+
+We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool and it`s free if you use it for non-commercail purposes.
 Here you have a view of the mould / parting line:
 ![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
 
