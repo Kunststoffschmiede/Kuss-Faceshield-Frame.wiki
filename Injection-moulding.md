@@ -11,7 +11,7 @@ Infos before you start:
 * Projected area of part: ~ 37 cm^2
 
 
-We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool which is free if you use it for non-commercail purposes.
+We designed the part with [Autodesk Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool which is free if you use it for non-commercail purposes.
 Here you have a view of the mould / parting line:
 
 ![Fusion 360](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Fusion360%20Mould_1.JPG)
