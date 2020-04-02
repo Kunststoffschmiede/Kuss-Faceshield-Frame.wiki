@@ -11,15 +11,13 @@ Infos before you start:
 * Projected area of part: ~ 37 cm^2
 
 
-We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool and it`s free if you use it for non-commercail purposes.
+We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool which is free if you use it for non-commercail purposes.
 Here you have a view of the mould / parting line:
 ![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
-
-And an explosion view of a simplified mould:
 ![Fusion 360](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Fusion360%20Mould_1.JPG)
 
 
-Our partner used a 2 cavity mould as shown here:
+Our partner 1st Mould used a 2 cavity mould as shown here:
 ![mould 1](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6874.JPG)
 ![mould 2](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6883.JPG)
 
