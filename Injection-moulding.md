@@ -13,8 +13,8 @@ Infos before you start:
 
 We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool which is free if you use it for non-commercail purposes.
 Here you have a view of the mould / parting line:
-![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
 ![Fusion 360](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Fusion360%20Mould_1.JPG)
+![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
 
 
 Our partner 1st Mould used a 2 cavity mould as shown here:
