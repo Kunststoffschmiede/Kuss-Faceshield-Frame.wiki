@@ -13,15 +13,18 @@ Infos before you start:
 
 We designed the part with [Fusion360](https://www.autodesk.de/products/fusion-360/overview). A powerful CAD tool which is free if you use it for non-commercail purposes.
 Here you have a view of the mould / parting line:
+
 ![Fusion 360](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Fusion360%20Mould_1.JPG)
 ![parting line](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/parting%20line%20mould.JPG)
 
 
 Our partner 1st Mould used a 2 cavity mould as shown here:
+
 ![mould 1](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6874.JPG)
 ![mould 2](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6883.JPG)
 
 Cycle-time for the 2 pieces is roughly 30 sec:
+
 ![arburg](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6890.JPG)
 ![machine](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6891.JPG)
 ![many](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6899.JPG)
