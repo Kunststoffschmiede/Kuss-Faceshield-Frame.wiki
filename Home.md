@@ -21,6 +21,7 @@ A big thank you to our partners that helped a lot realizing this project:
 * [Dresden Concept](https://www.dresden-concept.de/services/coronavirus-3d-druck.html) 
 * [Biosaxony](https://www.biosaxony.com/)
 * [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
+* [IPF Dresden] (https://www.ipfdd.de/de/ueber-uns/)
 * [1st Mould](https://www.1st-mould.de/)
 
 If you are searching for someone to 3D print the frame or help you CNC mill the injection mould visit:
