@@ -16,13 +16,12 @@ If you are struggling to obtain some in your area (Germany/Austria/Switzerland +
 ![terrazzo](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/_DSC6873.JPG)
 ![Render Kuss_Faceshield](https://github.com/Kunststoffschmiede/Kuss-Faceshield-Frame/blob/master/Kuss_Faceshield_Injection/Documentation/Kuss_Faceshield_Frame_Injection_Render_1.jpg)
 
-
 A big thank you to our partners that helped a lot realizing this project:
-* [Dresden Concept](https://www.dresden-concept.de/services/coronavirus-3d-druck.html) 
-* [Biosaxony](https://www.biosaxony.com/)
 * [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
 * [IPF Dresden](https://www.ipfdd.de/de/ueber-uns/)
 * [1st Mould](https://www.1st-mould.de/)
+* [Dresden Concept](https://www.dresden-concept.de/services/coronavirus-3d-druck.html) 
+* [Biosaxony](https://www.biosaxony.com/)
 
 If you are searching for someone to 3D print the frame or help you CNC mill the injection mould visit:
 https://www.makervsvirus.org/de/ (Germany only)
