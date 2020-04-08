@@ -18,8 +18,8 @@ If you are struggling to obtain some in your area (Germany/Austria/Switzerland +
 
 A big thank you to our partners that helped a lot realizing this project:
 * [ILK Dresden (TU Dresden)](https://tu-dresden.de/ing/maschinenwesen/ilk)
-* [IPF Dresden](https://www.ipfdd.de/de/ueber-uns/)
 * [1st Mould](https://www.1st-mould.de/)
+* [IPF Dresden](https://www.ipfdd.de/de/ueber-uns/)
 * [Dresden Concept](https://www.dresden-concept.de/services/coronavirus-3d-druck.html) 
 * [Biosaxony](https://www.biosaxony.com/)
 
